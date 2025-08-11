@@ -1,0 +1,16 @@
+[
+    {
+        "id": 1,
+        "name": "sazzadur",
+        "age": 32,
+        "email": "sazzadjashore@gmail.com",
+        "course": "CSE"
+    },
+    {
+        "id": 2,
+        "name": "Tipu",
+        "age": 30,
+        "email": "tipu@gmail.com",
+        "course": "Ocanography"
+    }
+]
